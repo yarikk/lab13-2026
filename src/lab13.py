@@ -1,22 +1,19 @@
-# -- Початок прикладу --
-#
-# def calculate_area(side_length):
-#   """
-#   Обчислює площу квадрата за довжиною його сторони.
-#
-#   Args:
-#     side_length: Довжина сторони квадрата.
-#
-#   Returns:
-#     Площа квадрата.
-#   """
-#   if side_length < 0:
-#     raise ValueError("Довжина сторони не може бути від'ємною.")
-#   return side_length * side_length
-#
-# -- Кінець прикладу --
+def merge_dicts(dict1, dict2):
+  """
+  Об'єднує два словники в один новий словник.
 
+  Args:
+    dict1: Перший словник.
+    dict2: Другий словник.
 
-# Напишіть реалізацію вашої функції/класу тут
-# (відповідно до вашого варіанту)
-pass
+  Returns:
+    Новий об'єднаний словник.
+  """
+  # Перевірка, що обидва аргументи є словниками
+  if not isinstance(dict1, dict) or not isinstance(dict2, dict):
+    raise TypeError("Обидва аргументи мають бути словниками.")
+  
+  # Копіюю перший словник і додаємо елементи з другого
+  result = dict1.copy()
+  result.update(dict2)
+  return result
